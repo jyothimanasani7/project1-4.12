@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Registration (Vahan) - Parivahan Sewa</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f0f4f8; }
+        header { background: #003366; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header a { color: white; text-decoration: none; font-weight: bold; }
+        .container { max-width: 600px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h2 { color: #003366; margin-top: 0; }
+        label { display: block; margin-top: 14px; font-weight: 600; }
+        input, select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { margin-top: 20px; width: 100%; padding: 12px; background: #003366; color: white; border: none; font-size: 16px; font-weight: bold; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #002147; }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Vahan - Vehicle Registration Services</h2>
+        <a href="index.html">&larr; Back to Home</a>
+    </header>
+    <div class="container">
+        <h2>Vehicle Registration / RC Request</h2>
+        <form action="parivahanAction" method="post">
+            <input type="hidden" name="serviceType" value="Vehicle Registration">
+
+            <label>RTO Office</label>
+            <input type="text" name="rto" placeholder="e.g., AP05 - Kakinada RTO" required>
+
+            <label>Owner Full Name</label>
+            <input type="text" name="applicantName" required>
+
+            <label>Chassis Number</label>
+            <input type="text" name="chassisNo" placeholder="17-character VIN/Chassis No." required>
+
+            <label>Fuel Type</label>
+            <select name="fuelType" required>
+                <option value="Petrol">Petrol</option>
+                <option value="Diesel">Diesel</option>
+                <option value="Electric (EV)">Electric (EV)</option>
+                <option value="CNG">CNG</option>
+            </select>
+
+            <label>Vehicle Model</label>
+            <input type="text" name="vehicleModel" placeholder="e.g., Honda Activa / Maruti Swift" required>
+
+            <button type="submit">Apply for Registration</button>
+        </form>
+    </div>
+</body>
+</html>
